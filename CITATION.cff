@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this repository and the methodological references listed below."
+title: "glnf-sort"
+type: software
+version: 0.1.0
+authors:
+  - family-names: "Reyes Martínez Lax"
+    given-names: "Manuel"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Multiple criteria decision support system for customer segmentation using a sorting outranking method"
+  authors:
+    - family-names: "Barrera"
+      given-names: "Felipe"
+    - family-names: "Segura"
+      given-names: "Marina"
+    - family-names: "Maroto"
+      given-names: "Concepción"
+  journal: "Expert Systems with Applications"
+  volume: 238
+  year: 2024
+  doi: "10.1016/j.eswa.2023.122310"
+references:
+  - type: article
+    title: "Multicriteria sorting method based on global and local search for supplier segmentation"
+    authors:
+      - family-names: "Barrera"
+        given-names: "Felipe"
+      - family-names: "Segura"
+        given-names: "Marina"
+      - family-names: "Maroto"
+        given-names: "Concepción"
+    journal: "International Transactions in Operational Research"
+    volume: 31
+    issue: 5
+    year: 2024
+    doi: "10.1111/itor.13288"
+  - type: software
+    title: "PrometheeTools: PROMETHEE and GLNF for Ranking and Sorting Problems"
+    authors:
+      - family-names: "Barrera"
+        given-names: "Felipe"
+      - family-names: "Segura"
+        given-names: "Marina"
+      - family-names: "Maroto"
+        given-names: "Concepción"
+    version: "0.1.0"
+    year: 2023
+    url: "https://CRAN.R-project.org/package=PrometheeTools"
